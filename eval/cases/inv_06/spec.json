@@ -1,0 +1,9 @@
+{
+  "case_id": "inv_06",
+  "base_repo": "inventory",
+  "split": "tuning",
+  "bug_type": "unrelated-log",
+  "difficulty": null,
+  "expect": "clean_failure",
+  "injections": []
+}
