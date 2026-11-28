@@ -1,0 +1,16 @@
+{
+  "case_id": "inv_05",
+  "base_repo": "inventory",
+  "split": "tuning",
+  "bug_type": "wrong-default-arg",
+  "difficulty": "L2",
+  "expect": "fix",
+  "target": "inventory/warehouse.py::Warehouse.add_batch",
+  "injections": [
+    {
+      "file": "inventory/warehouse.py",
+      "old": "def add_batch(self, batch, tags=None):\n        tags = [] if tags is None else tags",
+      "new": "def add_batch(self, batch, tags=[]):"
+    }
+  ]
+}

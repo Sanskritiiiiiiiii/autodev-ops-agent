@@ -1,0 +1,2 @@
+ERROR warehouse.py:73 item AB-0001 carries foreign tag CD-0002
+ERROR warehouse.py:73 item CD-0002 carries foreign tag AB-0001
