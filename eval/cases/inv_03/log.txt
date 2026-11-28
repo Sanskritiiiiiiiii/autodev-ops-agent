@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "run.py", line 10, in <module>
+    order = build_purchase_order(needed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "inventory/reorder.py", line 17, in build_purchase_order
+    cheapest = min(item.price for item in items)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: min() arg is an empty sequence

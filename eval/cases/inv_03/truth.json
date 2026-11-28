@@ -1,0 +1,9 @@
+{
+  "case_id": "inv_03",
+  "split": "tuning",
+  "bug_type": "wrong-operator",
+  "difficulty": "L3",
+  "expect": "fix",
+  "chunk_id": "inventory/reorder.py::reorder_needed@4",
+  "base_repo": "inventory"
+}
