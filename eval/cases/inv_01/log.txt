@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "run.py", line 4, in <module>
+    picked = warehouse.pick_slots(3)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "inventory/warehouse.py", line 59, in pick_slots
+    picked.append(slots[i])
+                  ~~~~~^^^
+IndexError: list index out of range
