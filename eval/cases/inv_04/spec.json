@@ -1,0 +1,16 @@
+{
+  "case_id": "inv_04",
+  "base_repo": "inventory",
+  "split": "tuning",
+  "bug_type": "wrong-dict-key",
+  "difficulty": "L1",
+  "expect": "fix",
+  "target": "inventory/models.py::StockItem.to_record",
+  "injections": [
+    {
+      "file": "inventory/models.py",
+      "old": "FIELD_MAP[\"quantity\"]: self.quantity,",
+      "new": "FIELD_MAP[\"qty\"]: self.quantity,"
+    }
+  ]
+}

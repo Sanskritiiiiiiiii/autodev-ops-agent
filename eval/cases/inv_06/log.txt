@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "run.py", line 9, in <module>
+    report = summarize_day([])
+             ^^^^^^^^^^^^^^^^^
+  File "run.py", line 6, in summarize_day
+    return {"average": average_temperature(readings)}
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "run.py", line 2, in average_temperature
+    return sum(readings) / len(readings)
+           ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+ZeroDivisionError: division by zero

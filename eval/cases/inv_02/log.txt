@@ -1,0 +1,1 @@
+ERROR warehouse.py:45 reservation failed: 'NoneType' object has no attribute 'quantity'

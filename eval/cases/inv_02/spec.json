@@ -1,0 +1,16 @@
+{
+  "case_id": "inv_02",
+  "base_repo": "inventory",
+  "split": "tuning",
+  "bug_type": "missing-none-check",
+  "difficulty": "L2",
+  "expect": "fix",
+  "target": "inventory/warehouse.py::Warehouse.reserve",
+  "injections": [
+    {
+      "file": "inventory/warehouse.py",
+      "old": "        if item is None:\n            return False\n",
+      "new": ""
+    }
+  ]
+}

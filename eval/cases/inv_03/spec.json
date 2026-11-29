@@ -1,0 +1,16 @@
+{
+  "case_id": "inv_03",
+  "base_repo": "inventory",
+  "split": "tuning",
+  "bug_type": "wrong-operator",
+  "difficulty": "L3",
+  "expect": "fix",
+  "target": "inventory/reorder.py::reorder_needed",
+  "injections": [
+    {
+      "file": "inventory/reorder.py",
+      "old": "i.quantity < i.reorder_point",
+      "new": "i.quantity > i.reorder_point"
+    }
+  ]
+}

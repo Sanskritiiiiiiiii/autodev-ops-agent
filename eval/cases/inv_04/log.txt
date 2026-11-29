@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "run.py", line 4, in <module>
+    record = item.to_record()
+             ^^^^^^^^^^^^^^^^
+  File "inventory/models.py", line 17, in to_record
+    FIELD_MAP["qty"]: self.quantity,
+    ~~~~~~~~~^^^^^^^
+KeyError: 'qty'

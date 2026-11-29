@@ -1,0 +1,16 @@
+{
+  "case_id": "inv_01",
+  "base_repo": "inventory",
+  "split": "tuning",
+  "bug_type": "off-by-one",
+  "difficulty": "L1",
+  "expect": "fix",
+  "target": "inventory/warehouse.py::Warehouse.pick_slots",
+  "injections": [
+    {
+      "file": "inventory/warehouse.py",
+      "old": "range(min(count, len(slots)))",
+      "new": "range(min(count, len(slots)) + 1)"
+    }
+  ]
+}

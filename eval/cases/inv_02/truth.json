@@ -1,0 +1,9 @@
+{
+  "case_id": "inv_02",
+  "split": "tuning",
+  "bug_type": "missing-none-check",
+  "difficulty": "L2",
+  "expect": "fix",
+  "chunk_id": "inventory/warehouse.py::Warehouse.reserve@34",
+  "base_repo": "inventory"
+}
